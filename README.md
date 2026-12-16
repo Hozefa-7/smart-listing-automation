@@ -79,7 +79,7 @@ flowchart LR
 
 | | |
 |---|---|
-| **In production** | 659 orders processed, $36k+ paid by buyers, 7 marketplaces, 9 game catalogues |
+| **In production** | 900+ orders processed, $40k+ paid by buyers, 7 marketplaces, 9 game catalogues |
 | **Scale** | ~14,000 lines of Python in 59 modules + a 1,100-line single-page dashboard |
 | **Config-driven** | Business rules, fees, platform limits and form steps all live in YAML. A new platform field means one config line, not a code change |
 | **Robustness** | Idempotent steps (each step records its own state), per-site failure isolation, dry-run mode for every command |
